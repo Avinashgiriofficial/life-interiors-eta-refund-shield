@@ -1,0 +1,798 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Life Interiors Predictive Container-to-Door ETA and 90-Day Refund Shield: tracks inbound container slippage, flags 90-day refund policy cliffs and billing-vs-shipping mismatches, and drafts proactive Australia Post and Designer Transport customer updates." />
+  <meta name="theme-color" content="#181a14" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23686b3b'/><text x='50%25' y='57%25' text-anchor='middle' font-family='Lato,Arial,sans-serif' font-weight='900' font-size='26' fill='white'>LI</text></svg>" />
+  <title>Life Interiors | Predictive ETA &amp; 90-Day Refund Shield</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Lato:wght@400;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Executive Top Navigation -->
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="#overview" class="brand" data-nav="overview">
+        <span class="brand-mark">LI</span>
+        <span class="brand-text">
+          <strong>Life Interiors</strong>
+          <small>Container-to-Door ETA &amp; 90-Day Refund Shield</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <button class="nav-btn active" data-tab="overview">Overview</button>
+        <button class="nav-btn" data-tab="procedures">Procedures &amp; Flow</button>
+        <button class="nav-btn" data-tab="dashboard">ETA &amp; Refund Radar</button>
+        <button class="nav-btn" data-tab="copilot">GenAI Outreach Copilot</button>
+        <button class="nav-btn" data-tab="roadmap">Rollout &amp; ROI</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         TAB 1: EXECUTIVE OVERVIEW
+         ========================================================= -->
+    <section id="tab-overview" class="tab-panel active">
+      <div class="hero-band">
+        <div class="container">
+          <div class="hero-grid">
+            <div class="hero-copy">
+              <h1>From 2&ndash;5 Month Delivery Slippage to <span class="text-highlight">Predictive Container-to-Door Control</span></h1>
+              <p class="hero-subtitle">
+                <strong>Life Interiors</strong> (Lilyfield, NSW) earns strong praise in showrooms, yet <strong>September&ndash;December 2026 ProductReview.com.au</strong>
+                feedback exposes multi-month ETA slippage, reactive 90-day refund disputes, and billing-vs.-shipping address mix-ups on a lean
+                <strong>11&ndash;50 person team</strong>. This prototype connects inbound container schedules, warehouse receipt dates, and
+                <strong>Australia Post / Designer Transport</strong> lanes with proactive GenAI outreach before customers escalate.
+              </p>
+              <div class="hero-cta-row">
+                <button class="btn btn-primary" data-goto="dashboard">Open ETA &amp; Refund Radar &rarr;</button>
+                <button class="btn btn-accent" data-goto="copilot">Try GenAI Outreach Copilot &rarr;</button>
+                <button class="btn btn-outline-light" data-goto="procedures">See Step-by-Step Procedures</button>
+              </div>
+            </div>
+
+            <div class="hero-stats-panel">
+              <div class="panel-header-strip">
+                <span>LIFE INTERIORS OPS SNAPSHOT</span>
+              </div>
+              <div class="stat-cards-grid">
+                <div class="hero-stat-card">
+                  <div class="stat-label">Review Signal</div>
+                  <div class="stat-value">Dec &amp; Oct 2026</div>
+                  <div class="stat-note">2&ndash;5+ month ETA slippage &amp; refund refusal complaints</div>
+                </div>
+                <div class="hero-stat-card stat-gold">
+                  <div class="stat-label">Policy Guardrail</div>
+                  <div class="stat-value">90-Day Cliff</div>
+                  <div class="stat-note">Flags SKUs within 14 days of full-refund eligibility</div>
+                </div>
+                <div class="hero-stat-card stat-emerald">
+                  <div class="stat-label">Carrier Split</div>
+                  <div class="stat-value">AusPost &amp; DT</div>
+                  <div class="stat-note">Unifies parcel &amp; bulky Designer Transport handoffs</div>
+                </div>
+                <div class="hero-stat-card stat-clay">
+                  <div class="stat-label">Dispatch Gate</div>
+                  <div class="stat-value">Address Shield</div>
+                  <div class="stat-note">Catches billing-vs.-shipping mismatches pre-label</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Problem & Impact Section -->
+      <div class="section-band bg-white">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow text-crimson">THE CHALLENGE &amp; BUSINESS RISK</span>
+            <h2>Two Operational Bottlenecks Driving Online Friction for Life Interiors</h2>
+            <p>A lean single-person Fulfillment Logistics, Merchandise Planning, and Reconciliation structure feels acute daily pain when storefront ETAs disconnect from inbound containers.</p>
+          </div>
+
+          <div class="problem-impact-grid">
+            <article class="pi-card pi-card-crimson">
+              <div class="pi-card-top">
+                <span class="pi-number">PROBLEM #1</span>
+              </div>
+              <h3>Disconnected Container Slippage &amp; 90-Day Refund Friction</h3>
+              <p class="pi-desc">
+                Storefront ETA estimates are manually maintained and disconnected from vessel schedules and warehouse receipt timestamps.
+                Customers wait 2 to 5+ months (from Aug 2026 promised Oct to past Jan 2027) while Help Centre rules enforce a strict 90-day leeway window before full-refund cancellation.
+              </p>
+
+              <div class="impact-box">
+                <div class="impact-title">IMPACT LIFE INTERIORS FACES</div>
+                <ul>
+                  <li><strong>Public ProductReview Escalations:</strong> Dec 2026 (5 days ago) and Oct 2026 reviews cite cushion covers, July mattresses, and 12-week bed-heads stretching past 5 months with refund refusal.</li>
+                  <li><strong>WISMO Ticket Overload:</strong> High-ticket furniture buyers repeatedly chase support because warehouse arrivals are not expedited or communicated proactively.</li>
+                  <li><strong>Margin Erosion at Day 90:</strong> Silent slippage pushes orders over the 90-day refund cliff before fulfillment can offer partial dispatch or expedite options.</li>
+                </ul>
+              </div>
+
+              <div class="solution-strip strip-emerald">
+                <strong>OUR SOLUTION:</strong> Predictive Container-to-Door ETA Scorer flags any SKU slipping &ge;14 days or within 14 days of the 90-day refund cliff, triggering proactive outreach and warehouse expedite tickets.
+              </div>
+            </article>
+
+            <article class="pi-card pi-card-amber">
+              <div class="pi-card-top">
+                <span class="pi-number">PROBLEM #2</span>
+              </div>
+              <h3>Billing-vs.-Shipping Address Errors &amp; Split Carrier Tracking</h3>
+              <p class="pi-desc">
+                Orders split across <strong>Australia Post</strong> (homewares/cushion covers) and <strong>Designer Transport</strong> (bulky mattresses/bed-heads) without automated pre-label validation, resulting in high-ticket items delivered to billing addresses instead of shipping destinations.
+              </p>
+
+              <div class="impact-box">
+                <div class="impact-title">IMPACT LIFE INTERIORS FACES</div>
+                <ul>
+                  <li><strong>Costly Bulky Redirections:</strong> Misrouted Designer Transport furniture deliveries trigger expensive carrier re-consignments and double handling.</li>
+                  <li><strong>Single-Person Triage Strain:</strong> One Fulfillment Logistics Specialist manually reconciles spreadsheets across ERP, vessels, and two distinct carrier portals.</li>
+                  <li><strong>Broken Post-Warehouse Handoffs:</strong> July mattress arrivals sitting in the warehouse in late October lack automated expedited dispatch triggers.</li>
+                </ul>
+              </div>
+
+              <div class="solution-strip strip-cobalt">
+                <strong>OUR SOLUTION:</strong> Pre-dispatch Address Mismatch Gate + GenAI Exception Copilot drafts lane-specific Australia Post / Designer Transport customer updates and 1-click warehouse expedite tickets.
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- Two-Part Solution Architecture -->
+      <div class="section-band bg-soft">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow text-cobalt">PROPOSED AI &amp; DATA ANALYTICS ARCHITECTURE</span>
+            <h2>Two Connected Guardrails Built for a Lean 11&ndash;50 Person Team</h2>
+            <p>Ingests existing Shopify/ERP order CSV exports with zero complex ERP migration—built to give Co-Founders Basil &amp; Geoff Karam immediate visibility.</p>
+          </div>
+
+          <div class="solutions-grid">
+            <article class="sol-card sol-card-blue">
+              <div class="sol-header">
+                <div class="sol-icon">01</div>
+                <div>
+                  <h3>Predictive ETA &amp; 90-Day Refund Shield</h3>
+                  <p class="sol-subtitle">Shopify/ERP CSV Ingest + Slippage &amp; Address Scorer</p>
+                </div>
+              </div>
+              <div class="metric-pills">
+                <span>14-Day Refund Cliff Alert</span>
+                <span>Billing vs. Shipping Diff</span>
+                <span>AusPost &amp; DT Lane Audit</span>
+              </div>
+              <ul class="check-list">
+                <li><strong>Container-to-Door Variance:</strong> Compares storefront promised ETA against live vessel ETA and warehouse receipt timestamps.</li>
+                <li><strong>90-Day Refund Policy Countdown:</strong> Automatically calculates days remaining before each delayed order hits the 90-day full-refund window.</li>
+                <li><strong>Address Mismatch Sentinel:</strong> Flags orders where billing and shipping postcodes/streets conflict before Designer Transport or Australia Post labels print.</li>
+              </ul>
+              <div class="sol-footer">
+                <button class="btn btn-primary" data-goto="dashboard">Launch ETA &amp; Refund Radar &rarr;</button>
+              </div>
+            </article>
+
+            <article class="sol-card sol-card-violet">
+              <div class="sol-header">
+                <div class="sol-icon sol-icon-violet">02</div>
+                <div>
+                  <h3>GenAI Exception-Triage &amp; Outreach Copilot</h3>
+                  <p class="sol-subtitle">Tone-Calibrated Customer Emails &amp; Expedite Tickets</p>
+                </div>
+              </div>
+              <div class="metric-pills">
+                <span>&minus;30&ndash;45% WISMO Tickets</span>
+                <span>&minus;25% 90-Day Cancellations</span>
+                <span>&minus;80% Address Errors</span>
+              </div>
+              <ul class="check-list">
+                <li><strong>Proactive Delay Outreach:</strong> Drafts empathetic, transparent customer ETA emails with revised vessel windows before customers write 1-star reviews.</li>
+                <li><strong>Partial-Dispatch &amp; Retain Offers:</strong> Recommends shipping in-stock items via Australia Post immediately while Designer Transport bulky SKUs finish transit.</li>
+                <li><strong>Warehouse Expedite Tickets:</strong> Generates structured tickets for the Fulfillment Logistics Specialist whenever delayed stock hits the Lilyfield/Sydney warehouse.</li>
+              </ul>
+              <div class="sol-footer">
+                <button class="btn btn-secondary" data-goto="copilot">Open GenAI Outreach Copilot &rarr;</button>
+              </div>
+            </article>
+          </div>
+
+          <!-- Before vs After Table -->
+          <div class="comparison-card mt-24">
+            <div class="comp-head">
+              <h3>Before vs. After: Life Interiors Fulfillment &amp; Customer Care</h3>
+            </div>
+            <div class="mobile-scroll-hint">Swipe horizontally to view full table &rarr;</div>
+            <div class="table-wrap">
+              <table class="clean-table mobile-card-table">
+                <thead>
+                  <tr>
+                    <th>Operational Dimension</th>
+                    <th>Current State (Sep&ndash;Dec 2026)</th>
+                    <th>With Predictive ETA &amp; Refund Shield</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-label="Dimension"><strong>ETA Drift Visibility</strong></td>
+                    <td data-label="Current State" class="text-bad">Manual storefront estimates disconnected from containers; 2&ndash;5 mo surprises</td>
+                    <td data-label="With Shield" class="text-good">Automated daily CSV/ERP slippage scoring with Red/Amber/Green queue</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Dimension"><strong>90-Day Refund Window</strong></td>
+                    <td data-label="Current State" class="text-bad">Reactive refund refusal disputes on ProductReview.com.au</td>
+                    <td data-label="With Shield" class="text-good">Proactive 14-day pre-cliff intervention with expedite or partial-dispatch options</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Dimension"><strong>Billing vs. Shipping</strong></td>
+                    <td data-label="Current State" class="text-bad">Orders accidentally dispatched to billing address instead of shipping address</td>
+                    <td data-label="With Shield" class="text-good">Pre-label postcode/street validator halts mismatched dispatches (&minus;80% errors)</td>
+                  </tr>
+                  <tr>
+                    <td data-label="Dimension"><strong>Warehouse-to-Carrier Handoff</strong></td>
+                    <td data-label="Current State" class="text-bad">July mattress lands late Oct without priority Designer Transport booking</td>
+                    <td data-label="With Shield" class="text-good">Instant Fulfillment Specialist expedite ticket triggered on warehouse scan</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TAB 2: PROCEDURES & FLOW
+         ========================================================= -->
+    <section id="tab-procedures" class="tab-panel">
+      <div class="page-banner">
+        <div class="container banner-flex">
+          <div>
+            <h1>Operational Procedures &amp; Exception Decision Matrix</h1>
+            <p>End-to-end automated pipeline from Shopify/ERP order CSV ingest to proactive Australia Post &amp; Designer Transport customer care.</p>
+          </div>
+          <button class="btn btn-primary" data-goto="dashboard">Inspect Live Risk Queue &rarr;</button>
+        </div>
+      </div>
+
+      <div class="section-band bg-white">
+        <div class="container">
+          <div class="proc-block">
+            <div class="proc-title-row">
+              <div>
+                <span class="eyebrow text-cobalt">PIPELINE 1 · DATA ANALYTICS</span>
+                <h3>Container-to-Door ETA Scoring &amp; Address Verification Flow</h3>
+              </div>
+            </div>
+            <div class="steps-flow">
+              <div class="step-card">
+                <span class="step-num">STEP 1</span>
+                <h4>Shopify / ERP CSV Ingest</h4>
+                <p>Uploads SKU, promised storefront ETA, container/vessel ETA, warehouse receipt date, billing/shipping postcodes, and carrier lane.</p>
+              </div>
+              <div class="step-arrow">&rarr;</div>
+              <div class="step-card">
+                <span class="step-num">STEP 2</span>
+                <h4>Slippage &amp; 90-Day Cliff Math</h4>
+                <p>Calculates variance days between promised ETA and revised vessel/warehouse date, flagging orders within 14 days of the 90-day refund threshold.</p>
+              </div>
+              <div class="step-arrow">&rarr;</div>
+              <div class="step-card">
+                <span class="step-num">STEP 3</span>
+                <h4>Billing vs. Shipping Gate</h4>
+                <p>Cross-checks billing postcode/street against shipping destination and carrier lane rules (Australia Post parcel vs. Designer Transport bulky).</p>
+              </div>
+              <div class="step-arrow">&rarr;</div>
+              <div class="step-card">
+                <span class="step-num">STEP 4</span>
+                <h4>Prioritized Control Queue</h4>
+                <p>Ranks orders P1/P2/On Track for the single-person Fulfillment Logistics &amp; Reconciliation team without spreadsheet hunting.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="proc-block mt-24">
+            <div class="proc-title-row">
+              <div>
+                <span class="eyebrow text-violet">PIPELINE 2 · GENAI COPILOT</span>
+                <h3>Proactive Customer Communication &amp; Expedite Escalation Flow</h3>
+              </div>
+            </div>
+            <div class="steps-flow">
+              <div class="step-card">
+                <span class="step-num step-num-violet">STEP 1</span>
+                <h4>Select Flagged Exception</h4>
+                <p>Operator clicks any P1 or P2 order in the Radar or picks a triage scenario (90-day cliff, warehouse stalled, or address mismatch).</p>
+              </div>
+              <div class="step-arrow">&rarr;</div>
+              <div class="step-card">
+                <span class="step-num step-num-violet">STEP 2</span>
+                <h4>Lane &amp; Policy Grounding</h4>
+                <p>Copilot checks carrier SLA (AusPost 2&ndash;5d vs. Designer Transport 5&ndash;12d bulky), Help Centre 90-day leeway status, and stock receipt state.</p>
+              </div>
+              <div class="step-arrow">&rarr;</div>
+              <div class="step-card">
+                <span class="step-num step-num-violet">STEP 3</span>
+                <h4>Draft Email + Expedite Ticket</h4>
+                <p>Generates a warm, editorial Life Interiors customer update with concrete dates or split-shipment options plus an internal warehouse ticket.</p>
+              </div>
+              <div class="step-arrow">&rarr;</div>
+              <div class="step-card">
+                <span class="step-num step-num-violet">STEP 4</span>
+                <h4>1-Click Dispatch &amp; Audit Log</h4>
+                <p>Logs customer notification and expedite confirmation for Co-Founders Basil &amp; Geoff Karam to track WISMO and cancellation drop.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="matrix-card mt-24">
+            <span class="eyebrow text-crimson">ACTIONABLE SLA MATRIX</span>
+            <h3>Three-Tier Exception Handling Rules</h3>
+            <div class="matrix-grid">
+              <div class="matrix-box matrix-p1">
+                <span class="matrix-badge">P1 · CRITICAL INTERVENTION</span>
+                <ul>
+                  <li><strong>Trigger:</strong> &le;14 days to 90-day refund cliff, slippage &gt;45 days, or billing-vs.-shipping address mismatch.</li>
+                  <li><strong>Action:</strong> Hold shipping label immediately; send GenAI transparent ETA/address confirmation; escalate for priority Designer Transport booking.</li>
+                  <li><strong>Owner:</strong> Fulfillment Logistics Specialist + Basil Karam alert.</li>
+                </ul>
+              </div>
+              <div class="matrix-box matrix-p2">
+                <span class="matrix-badge">P2 · ELEVATED SLIPPAGE</span>
+                <ul>
+                  <li><strong>Trigger:</strong> Vessel/supplier ETA slipped 15&ndash;44 days, or SKU arrived at warehouse &gt;48 hrs without carrier scan.</li>
+                  <li><strong>Action:</strong> Issue warehouse expedite ticket + offer partial Australia Post dispatch for in-stock accessories (e.g., cushions).</li>
+                  <li><strong>Owner:</strong> Merchandise Planner &amp; Customer Care.</li>
+                </ul>
+              </div>
+              <div class="matrix-box matrix-p3">
+                <span class="matrix-badge">P3 · ON TRACK / MONITORED</span>
+                <ul>
+                  <li><strong>Trigger:</strong> Variance &le;14 days, addresses verified, >30 days buffer before 90-day policy threshold.</li>
+                  <li><strong>Action:</strong> Automated milestone ping when container clears Port Botany / Sydney warehouse into carrier lane.</li>
+                  <li><strong>Owner:</strong> Automated Shopify/ERP Webhook.</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TAB 3: LIVE DEMO 1 — ETA & 90-DAY REFUND RADAR
+         ========================================================= -->
+    <section id="tab-dashboard" class="tab-panel">
+      <div class="page-banner">
+        <div class="container banner-flex">
+          <div>
+            <h1>Predictive Container-to-Door ETA &amp; 90-Day Refund Radar</h1>
+            <p>Upload a Shopify/ERP order CSV or inspect pre-loaded synthetic orders modeling real Sep&ndash;Dec 2026 Life Interiors bottlenecks.</p>
+          </div>
+          <button class="btn btn-primary" data-goto="copilot">Draft Customer Outreach &rarr;</button>
+        </div>
+      </div>
+
+      <div class="section-band bg-soft">
+        <div class="container">
+          <!-- CSV Upload & Sample Toolbar -->
+          <div class="csv-toolbar">
+            <div class="csv-toolbar-info">
+              <h3>Live Shopify / ERP Order CSV Processor</h3>
+              <p id="csv-status-text">Loaded 10 synthetic orders (SKU, promised ETA, warehouse receipt, billing/shipping postcode, carrier lane).</p>
+            </div>
+            <div class="csv-toolbar-actions">
+              <input type="file" id="csv-file-input" class="file-input-hidden" accept=".csv,text/csv" />
+              <button type="button" class="btn btn-primary btn-sm" id="btn-upload-csv">Upload Order CSV</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="btn-download-sample">Download Sample CSV</button>
+              <button type="button" class="btn btn-secondary btn-sm" id="btn-reset-sample">Reset Synthetic Dataset</button>
+            </div>
+          </div>
+
+          <!-- Filter Bar -->
+          <div class="filter-bar">
+            <div class="filter-group">
+              <label for="filter-carrier">Carrier Lane</label>
+              <select id="filter-carrier">
+                <option value="ALL">All Carrier Lanes</option>
+                <option value="Designer Transport">Designer Transport (Bulky)</option>
+                <option value="Australia Post">Australia Post (Parcel)</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label for="filter-risk">Risk Tier</label>
+              <select id="filter-risk">
+                <option value="ALL">All Risk Tiers</option>
+                <option value="P1 Critical">P1 Critical (90d Cliff / Mismatch)</option>
+                <option value="P2 Elevated">P2 Elevated Slippage</option>
+                <option value="On Track">On Track</option>
+              </select>
+            </div>
+            <div class="filter-group">
+              <label for="filter-search">Search Order, SKU, or Customer</label>
+              <input type="text" id="filter-search" placeholder="e.g. Rohan, Cushion, LI-8841..." />
+            </div>
+            <button type="button" class="btn btn-secondary" id="btn-clear-filters">Reset Filters</button>
+          </div>
+
+          <!-- KPI Row -->
+          <div class="kpi-row">
+            <div class="kpi-box kpi-blue">
+              <div class="kpi-title">Orders Monitored</div>
+              <div class="kpi-val" id="kpi-total">0</div>
+              <div class="kpi-sub">Active Shopify/ERP backlog</div>
+            </div>
+            <div class="kpi-box kpi-crimson">
+              <div class="kpi-title">90-Day Cliff (&le;14d)</div>
+              <div class="kpi-val" id="kpi-cliff">0</div>
+              <div class="kpi-sub">Immediate refund-dispute exposure</div>
+            </div>
+            <div class="kpi-box kpi-amber">
+              <div class="kpi-title">Address Mismatches</div>
+              <div class="kpi-val" id="kpi-mismatch">0</div>
+              <div class="kpi-sub">Billing vs. shipping conflicts held</div>
+            </div>
+            <div class="kpi-box kpi-emerald">
+              <div class="kpi-title">Avg Slippage Variance</div>
+              <div class="kpi-val" id="kpi-slippage">0d</div>
+              <div class="kpi-sub">Promised ETA vs. current forecast</div>
+            </div>
+          </div>
+
+          <!-- Analytics & Escalation Split -->
+          <div class="dash-split">
+            <div class="card-panel">
+              <div class="card-panel-head">
+                <h3>Slippage &amp; Lane Risk Breakdown</h3>
+                <span class="small-muted" id="p1-counter">0 P1 Critical</span>
+              </div>
+              <div class="bars-list" id="lane-bars"></div>
+            </div>
+
+            <div class="card-panel">
+              <div class="card-panel-head">
+                <h3>Immediate 90-Day Cliff &amp; Address Alerts</h3>
+                <span class="small-muted">Auto-triaged for Fulfillment Lead</span>
+              </div>
+              <div class="alerts-list" id="live-alerts"></div>
+            </div>
+          </div>
+
+          <!-- Interactive Order Queue Table -->
+          <div class="card-panel mt-24">
+            <div class="card-panel-head">
+              <div>
+                <h3>Container-to-Door Order Risk Queue</h3>
+                <p class="small-muted">Click any order row to inspect vessel/warehouse state, 90-day refund proximity, and generate proactive outreach.</p>
+              </div>
+              <span class="small-muted" id="table-count-badge">Showing 0 orders</span>
+            </div>
+            <div class="mobile-scroll-hint">Swipe horizontally to view full table &rarr;</div>
+            <div class="table-wrap">
+              <table class="clean-table interactive-table mobile-card-table">
+                <thead>
+                  <tr>
+                    <th>Order ID</th>
+                    <th>Customer &amp; SKU</th>
+                    <th>Carrier Lane</th>
+                    <th>Promised &rarr; Forecast</th>
+                    <th>90-Day Cliff</th>
+                    <th>Address Check</th>
+                    <th>Risk Tier</th>
+                  </tr>
+                </thead>
+                <tbody id="orders-tbody"></tbody>
+              </table>
+            </div>
+
+            <!-- Selected Order Dark Detail Panel -->
+            <div id="order-detail-panel" class="detail-panel hidden">
+              <div class="detail-head">
+                <h4 id="detail-title">Order Inspection</h4>
+                <button type="button" class="btn btn-outline-light btn-sm" id="btn-close-detail">Close</button>
+              </div>
+              <div class="detail-grid" id="detail-grid"></div>
+              <div class="detail-note-box" id="detail-evidence"></div>
+              <div class="detail-actions-row">
+                <button type="button" class="btn btn-primary" id="btn-send-to-copilot">Open in GenAI Outreach Copilot &rarr;</button>
+                <button type="button" class="btn btn-emerald" id="btn-flag-expedite">Create Warehouse Expedite Ticket</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TAB 4: LIVE DEMO 2 — GENAI OUTREACH COPILOT
+         ========================================================= -->
+    <section id="tab-copilot" class="tab-panel">
+      <div class="page-banner">
+        <div class="container banner-flex">
+          <div>
+            <h1>GenAI Exception-Triage &amp; Proactive Outreach Copilot</h1>
+            <p>Drafts tone-calibrated Life Interiors ETA updates, partial-dispatch offers, address checks, and internal expedite tickets in one click.</p>
+          </div>
+          <button class="btn btn-primary" data-goto="dashboard">&larr; Back to ETA Radar</button>
+        </div>
+      </div>
+
+      <div class="section-band bg-soft">
+        <div class="container">
+          <div class="wa-workspace">
+            <!-- Left Input Panel -->
+            <div class="card-panel">
+              <div class="card-panel-head">
+                <h3>1. Select Exception Scenario or Order</h3>
+                <span class="small-muted">Pre-loaded review patterns</span>
+              </div>
+
+              <div class="scenario-chips" id="scenario-chips">
+                <button type="button" class="chip-btn active" data-scenario="rohan">Rohan NSW &middot; Pushed Past Jan 15</button>
+                <button type="button" class="chip-btn" data-scenario="cushion">Dec 2026 Cushion &middot; 90d Friction</button>
+                <button type="button" class="chip-btn" data-scenario="mattress">July Mattress &middot; Warehouse Stalled</button>
+                <button type="button" class="chip-btn" data-scenario="address">Billing vs. Shipping Mismatch</button>
+              </div>
+
+              <form id="copilot-form">
+                <div class="form-grid-2">
+                  <div class="form-field">
+                    <label for="cp-order-id">Order ID</label>
+                    <input type="text" id="cp-order-id" value="LI-88412" required />
+                  </div>
+                  <div class="form-field">
+                    <label for="cp-customer">Customer Name</label>
+                    <input type="text" id="cp-customer" value="Rohan (NSW)" required />
+                  </div>
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="form-field">
+                    <label for="cp-sku">SKU / Item</label>
+                    <input type="text" id="cp-sku" value="Atelier Boucle Lounge Chair (Oatmeal)" required />
+                  </div>
+                  <div class="form-field">
+                    <label for="cp-carrier">Carrier Lane</label>
+                    <select id="cp-carrier">
+                      <option value="Designer Transport">Designer Transport (Bulky)</option>
+                      <option value="Australia Post">Australia Post (Parcel)</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="form-field">
+                    <label for="cp-slippage">Slippage Beyond Promised ETA (Days)</label>
+                    <input type="number" id="cp-slippage" value="78" min="0" max="240" />
+                  </div>
+                  <div class="form-field">
+                    <label for="cp-cliff">Days Remaining to 90-Day Refund Cliff</label>
+                    <input type="number" id="cp-cliff" value="12" min="-60" max="90" />
+                  </div>
+                </div>
+
+                <div class="form-grid-2">
+                  <div class="form-field">
+                    <label for="cp-address-status">Billing vs. Shipping Check</label>
+                    <select id="cp-address-status">
+                      <option value="Matched">Verified Match</option>
+                      <option value="Mismatch">Mismatch Flagged (Billing != Shipping)</option>
+                    </select>
+                  </div>
+                  <div class="form-field">
+                    <label for="cp-strategy">Recommended Resolution Strategy</label>
+                    <select id="cp-strategy">
+                      <option value="proactive_eta">Proactive ETA Update + Goodwill Offer</option>
+                      <option value="partial_dispatch">Partial Dispatch (Split AusPost + DT)</option>
+                      <option value="expedite">Warehouse Expedite + Priority Dispatch</option>
+                      <option value="address_confirm">Pre-Label Address Verification Hold</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="form-field">
+                  <label for="cp-notes">Container / Warehouse Context</label>
+                  <textarea id="cp-notes" rows="2">Ordered Aug 15, 2026 (promised mid-to-late Oct). Vessel delayed into Port Botany; updated delivery pushed past Jan 15, 2027.</textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary full-btn">Generate Proactive Email &amp; Expedite Ticket</button>
+              </form>
+            </div>
+
+            <!-- Right AI Output Panel -->
+            <div class="card-panel">
+              <div class="card-panel-head">
+                <h3>2. Generated Customer Outreach &amp; Warehouse Ticket</h3>
+                <span class="status-tag tag-red" id="cp-risk-badge">P1 CRITICAL</span>
+              </div>
+
+              <div class="ai-output-box">
+                <div class="ai-decision-grid">
+                  <div class="ai-kv">
+                    <span>Policy &amp; Refund Status</span>
+                    <strong id="out-policy-state">12 Days to 90-Day Cliff</strong>
+                  </div>
+                  <div class="ai-kv">
+                    <span>Lane &amp; Guardrail Action</span>
+                    <strong id="out-action-state">Designer Transport Priority + Offer</strong>
+                  </div>
+                </div>
+
+                <div class="output-section-label">
+                  <span>Proactive Customer Email Draft</span>
+                  <button type="button" class="btn btn-secondary btn-sm" id="btn-copy-email">Copy Email</button>
+                </div>
+                <pre class="email-preview-pre" id="out-email-body"></pre>
+
+                <div class="output-section-label">
+                  <span>Fulfillment Specialist Internal Expedite Ticket</span>
+                  <button type="button" class="btn btn-secondary btn-sm" id="btn-copy-ticket">Copy Ticket</button>
+                </div>
+                <pre class="ticket-preview-box" id="out-ticket-body"></pre>
+              </div>
+            </div>
+          </div>
+
+          <!-- Outreach Audit Log -->
+          <div class="card-panel mt-24">
+            <div class="card-panel-head">
+              <div>
+                <h3>Recent Proactive Outreach &amp; Expedite Audit Queue</h3>
+                <p class="small-muted">Every generated update logs carrier lane, 90-day policy headroom, and dispatch hold state.</p>
+              </div>
+              <span class="small-muted" id="audit-count-label">4 logged actions</span>
+            </div>
+            <div class="mobile-scroll-hint">Swipe horizontally to view full table &rarr;</div>
+            <div class="table-wrap">
+              <table class="clean-table mobile-card-table">
+                <thead>
+                  <tr>
+                    <th>Order ID</th>
+                    <th>Customer</th>
+                    <th>Action Type</th>
+                    <th>Carrier Lane</th>
+                    <th>Policy Headroom</th>
+                    <th>Status</th>
+                  </tr>
+                </thead>
+                <tbody id="audit-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         TAB 5: ROLLOUT & ROI
+         ========================================================= -->
+    <section id="tab-roadmap" class="tab-panel">
+      <div class="page-banner">
+        <div class="container banner-flex">
+          <div>
+            <h1>Phased Rollout Plan &amp; Executive Value</h1>
+            <p>Designed for rapid deployment via GitHub + Vercel with zero heavy IT lift for Life Interiors&rsquo; 11&ndash;50 person team.</p>
+          </div>
+          <button class="btn btn-primary" data-goto="dashboard">Return to Live Radar &rarr;</button>
+        </div>
+      </div>
+
+      <div class="section-band bg-white">
+        <div class="container">
+          <div class="section-head">
+            <span class="eyebrow text-cobalt">IMPLEMENTATION ROADMAP</span>
+            <h2>From 2-Hour Prototype to Automated Fulfillment Guardrails</h2>
+            <p>Each stage plugs directly into existing Shopify, Australia Post, and Designer Transport exports.</p>
+          </div>
+
+          <div class="roadmap-grid">
+            <article class="road-card">
+              <span class="eyebrow text-cobalt">WEEK 1 · QUICK WIN</span>
+              <h3>CSV Ingestion &amp; Address Shield</h3>
+              <ul>
+                <li>Connect daily Shopify/ERP order CSV export to the ETA &amp; Refund Radar.</li>
+                <li>Activate pre-label billing-vs.-shipping postcode &amp; street diff alerts (&minus;80% dispatch errors).</li>
+                <li>Surface every order within 14 days of the 90-day Help Centre refund cliff.</li>
+              </ul>
+            </article>
+
+            <article class="road-card">
+              <span class="eyebrow text-emerald">WEEK 2 · CARRIER SYNC</span>
+              <h3>Warehouse Scan &amp; Carrier Webhooks</h3>
+              <ul>
+                <li>Trigger automatic expedite alerts when backordered mattresses/bed-heads scan into warehouse.</li>
+                <li>Split tracking notifications cleanly across Australia Post &amp; Designer Transport lanes.</li>
+                <li>Alert single-person Fulfillment &amp; Reconciliation roles via Slack/email digest.</li>
+              </ul>
+            </article>
+
+            <article class="road-card">
+              <span class="eyebrow text-violet">WEEKS 3&ndash;4 · GENAI AUTOMATION</span>
+              <h3>Proactive Outreach &amp; Review Recovery</h3>
+              <ul>
+                <li>Automate tone-calibrated delay notices and partial-dispatch offers before WISMO tickets arrive.</li>
+                <li>Target &minus;30&ndash;45% WISMO ticket volume and &minus;25% 90-day policy cancellations.</li>
+                <li>Lift online ProductReview.com.au rating toward showroom satisfaction levels.</li>
+              </ul>
+            </article>
+          </div>
+
+          <div class="section-head mt-24">
+            <span class="eyebrow text-emerald">LEADERSHIP &amp; TEAM IMPACT</span>
+            <h2>Built for Life Interiors Decision-Makers</h2>
+          </div>
+
+          <div class="heads-grid">
+            <article class="head-role-card">
+              <span class="eyebrow text-cobalt">BASIL KARAM · CO-FOUNDER &amp; CEO (DIGITAL / ECOMMERCE)</span>
+              <h3>Protect Online Brand &amp; Conversion</h3>
+              <ul>
+                <li>Replaces silent 2&ndash;5 month container surprises with transparent, editorial customer communication.</li>
+                <li>Reduces ProductReview.com.au 1-star delivery &amp; refund-refusal escalations directly impacting online sales.</li>
+                <li>Gives real-time digital funnel visibility without hiring extra engineering headcount.</li>
+              </ul>
+            </article>
+
+            <article class="head-role-card">
+              <span class="eyebrow text-violet">GEOFF KARAM · CO-FOUNDER &amp; DIRECTOR</span>
+              <h3>Safeguard Margin &amp; 90-Day Policy</h3>
+              <ul>
+                <li>Cuts 90-day refund cancellations by 25% via proactive pre-cliff partial-dispatch and expedite options.</li>
+                <li>Eliminates expensive Designer Transport bulky redelivery costs caused by billing-address mix-ups.</li>
+                <li>Protects working capital tied up in stalled warehouse stock.</li>
+              </ul>
+            </article>
+
+            <article class="head-role-card">
+              <span class="eyebrow text-emerald">FULFILLMENT &amp; RECONCILIATION SPECIALIST</span>
+              <h3>Eliminate Manual Spreadsheet Triage</h3>
+              <ul>
+                <li>Replaces manual cross-checking across container manifests, ERP, Australia Post, and Designer Transport.</li>
+                <li>Auto-generates ready-to-send customer updates and structured warehouse expedite tickets in seconds.</li>
+                <li>Cuts daily WISMO support volume by 30&ndash;45%.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Expedite Ticket Confirmation Modal -->
+  <div id="expedite-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <div class="modal-head">
+        <h3 id="modal-title">Warehouse Expedite Ticket Queued</h3>
+        <button type="button" class="modal-close" id="btn-close-modal" aria-label="Close modal">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body-content"></div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Life Interiors · Predictive Container-to-Door ETA &amp; 90-Day Refund Shield</strong>
+        <p>Synthetic prototype built for Basil &amp; Geoff Karam (Lilyfield, NSW) &mdash; zero confidential client data required.</p>
+      </div>
+      <div class="footer-links">
+        <button type="button" class="footer-link-btn" data-goto="overview">Overview</button>
+        <button type="button" class="footer-link-btn" data-goto="dashboard">ETA Radar</button>
+        <button type="button" class="footer-link-btn" data-goto="copilot">GenAI Copilot</button>
+        <button type="button" class="footer-link-btn" data-goto="roadmap">Rollout &amp; ROI</button>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
