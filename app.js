@@ -605,7 +605,7 @@ document.getElementById('btn-reset-sample').addEventListener('click', () => {
 });
 
 // =========================================================
-// GENAI OUTREACH COPILOT (TAB 4)
+// PROACTIVE OUTREACH ENGINE (TAB 4)
 // =========================================================
 function loadOrderIntoCopilot(o) {
   document.getElementById('cp-order-id').value = o.orderId;
@@ -706,7 +706,7 @@ Because your order is approaching our 90-day delivery window (${cliff} days rema
 2. Full Refund Flexibility: If the revised window does not suit your timeline, reply directly and we will process a fee-free resolution without friction.
 
 Warm regards,
-Life Interiors Fulfillment & Care Team`;
+Life Interiors Dispatch & Care Team`;
   } else if (strategy === 'expedite') {
     emailDraft = `Subject: Good News — ${sku} (${orderId}) Has Reached Our Warehouse & Is Being Expedited
 
@@ -717,7 +717,7 @@ Your ${sku} has officially cleared inbound receiving at our Sydney warehouse. Gi
 You will receive your live ${carrier} tracking link within 24 business hours. Thank you for bearing with us—we appreciate your support of Life Interiors.
 
 Warm regards,
-Life Interiors Fulfillment & Care Team`;
+Life Interiors Dispatch & Care Team`;
   } else {
     emailDraft = `Subject: Transparent Delivery Update & Priority Care for Order ${orderId}
 
@@ -732,7 +732,7 @@ Life Interiors Customer Care`;
   }
 
   const ticketText = `[EXPEDITE / EXCEPTION TICKET #${orderId}]
-OWNER: Fulfillment Logistics Specialist (Lilyfield, NSW)
+OWNER: Dispatch Logistics Specialist (Lilyfield, NSW)
 PRIORITY: ${isCritical ? 'P1-URGENT' : 'P2-ELEVATED'}
 CARRIER LANE: ${carrier}
 ADDRESS CHECK: ${addrStatus === 'Mismatch' ? 'HOLD LABEL — Verify Billing vs. Shipping Postcode' : 'Verified Match'}
@@ -790,7 +790,7 @@ bindCopy('btn-copy-ticket', 'out-ticket-body', 'Ticket');
 function openExpediteModal(o) {
   const modal = document.getElementById('expedite-modal');
   document.getElementById('modal-body-content').innerHTML = `
-    <p><strong>${o.orderId}</strong> (${o.customer} — ${o.sku}) has been queued for immediate action by the <strong>Fulfillment Logistics Specialist</strong>.</p>
+    <p><strong>${o.orderId}</strong> (${o.customer} — ${o.sku}) has been queued for immediate action by the <strong>Dispatch Logistics Specialist</strong>.</p>
     <ul>
       <li><strong>Carrier Lane:</strong> ${o.carrierLane}</li>
       <li><strong>Address Gate:</strong> ${o.addressMatch ? 'Passed' : 'HOLD — Billing vs. Shipping mismatch'}</li>
